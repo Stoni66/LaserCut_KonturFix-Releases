@@ -1,31 +1,35 @@
-# LaserCut KonturFix – Official Releases
+# LaserCut KonturFix – official Windows downloads
 
-This repository provides the official Windows installer and release information for **LaserCut KonturFix**.
+## Current release: V3.8.0
 
-## Current version: v3.1.0
+**[Download the multilingual Windows installer](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/download/v3.8.0/LaserCut_KonturFix_v3_8_0_multilingual_Setup.exe)**
 
-[Download LaserCut_KonturFix_v3_1_0_multilingual_Setup.exe](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/download/v3.1.0/LaserCut_KonturFix_v3_1_0_multilingual_Setup.exe)
+Windows 10/11, 64-bit · **English / Deutsch / Français / Español / Italiano**
 
-[View the v3.1.0 release notes](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/tag/v3.1.0)
+The language selected in the installer is applied automatically on the first application launch. Later in-app language changes remain saved until the next installation.
 
-SHA-256:
+[Release notes and checksums](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/tag/v3.8.0) · [Watch the new video](https://youtu.be/frJAzvalcjk) · [Product website](https://stoni66.github.io/LaserCut_KonturFix/) · [Previous releases](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases)
 
-```text
-7e0b1abaf0ade2a258d66f9b606283c7d221a97e0d219757dd02a360007dfcbb
-```
+[![LaserCut KonturFix V3.8.0 – integrated nesting](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/download/v3.8.0/LaserCut_KonturFix_V3.8.0_Promo.png)](https://youtu.be/frJAzvalcjk)
 
-Version 3.1.0 adds seven menu groups, tolerance-limited Bezier simplification, a measured preview deviation, optional DXF reference contours and updated five-language help with an illustrated quick start. NC generation remains a placeholder.
+### What's new?
 
-## Product information
+**Integrated nesting:** arrange multiple DXF designs on a sheet, control quantities and clearances, adjust placed copies, export DXF or send the entire layout directly to NC. Original sheet dimensions are retained without an extra stock allowance.
 
-- [Product website](https://stoni66.github.io/LaserCut_KonturFix/)
-- [German documentation](https://github.com/Stoni66/LaserCut_KonturFix/blob/main/README_de.md)
-- [English documentation](https://github.com/Stoni66/LaserCut_KonturFix/blob/main/README_en.md)
+The workflow connects image preparation, masks, bridges, Bézier smoothing, SVG/DXF output, nesting and NC generation for DMG LASERTEC / Siemens. Interface and offline help are available in all five languages.
 
-## Repository contents
+### Free one-year license
 
-Only the Windows installer is uploaded as a release asset. The LaserCut KonturFix application source code and private licensing keys are not stored in this repository.
+Anyone can request a free one-year license, try all features without restrictions and receive the latest version. **[Contact Oswald Steiner](mailto:oswald@steinernet.at).**
 
-GitHub automatically displays “Source code (zip)” and “Source code (tar.gz)” for every tag. Those automatically generated archives contain only the files committed to this small release repository; they are not uploaded application source-code packages.
+### Which file should I download?
 
-Developed by Oswald Steiner.
+Choose `LaserCut_KonturFix_v3_8_0_multilingual_Setup.exe` from the release assets. Python is included. Close older running versions before updating. `SHA256SUMS.txt` lets you verify the downloaded files. The installer is unsigned.
+
+GitHub automatically creates “Source code” ZIP/TAR archives. Those contain this documentation repository, **not the application or its source code**. Application source, private keys and license generators are not published here.
+
+Nesting and NC sessions must be saved as separate DXF/NC output; they are not yet included in `.lkfproj`. The NC preview is geometric, not a full machine simulation.
+
+### Deutsch
+
+**V3.8.0 mit integriertem Nesting:** Motive auf der Materialplatte anordnen, Abstände prüfen und die gesamte Platte direkt an die NC-Erzeugung übergeben. Installer, Oberfläche und Hilfe in fünf Sprachen. Kostenlose Jahreslizenz mit allen Funktionen und der neuesten Version auf Anfrage: **oswald@steinernet.at**.
